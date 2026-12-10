@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-09T22:00:08.743283+00:00",
+  "fetched_at": "2026-12-10T23:45:29.850978+00:00",
   "source": "Travis County Clerk \u2013 tccsearch.org",
   "county": "Travis County, TX (Austin)",
   "date_range": {
-    "from": "2026-12-02",
-    "to": "2026-12-09"
+    "from": "2026-12-03",
+    "to": "2026-12-10"
   },
   "total": 0,
   "with_address": 0,
